@@ -22,7 +22,10 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
+          accept-android-sdk-licenses: true
 
       - name: Restore debug keystore
         run: |
@@ -41,7 +44,7 @@ jobs:
           gradle-version: '9.3.1'
 
       - name: Run unit tests
-        run: gradle :app:testDebugUnitTest --tests "com.example.JapaneseTextProcessorTest" --tests "com.example.SrsSchedulerTest" --tests "com.example.PitchAndKanjiHelpersTest" --no-daemon
+        run: gradle :app:testDebugUnitTest --tests "com.example.JapaneseTextProcessorTest" --tests "com.example.SrsSchedulerTest" --tests "com.example.PitchAndKanjiHelpersTest" --tests "com.example.JlptCurriculumTest" --no-daemon
 
       - name: Build Debug APK
         run: gradle assembleDebug --no-daemon
