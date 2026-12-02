@@ -1,0 +1,6 @@
+{
+  "name": "Shiori",
+  "description": "Mobile-first Japanese immersion reader, dialogue studio, and SRS flashcard trainer inspired by Migaku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Shiori</string>
+    <string name="nav_reader">Reader</string>
+    <string name="nav_immersion">Immersion</string>
+    <string name="nav_deck">Deck / SRS</string>
+    <string name="nav_stats">Stats</string>
+</resources>
